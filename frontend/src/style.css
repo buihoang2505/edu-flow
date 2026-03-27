@@ -1,0 +1,124 @@
+/* Reset */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0; padding: 0;
+  overflow-x: hidden;
+}
+body { display: block; }
+#app { width: 100%; min-height: 100vh; }
+a { text-decoration: none; color: inherit; }
+
+/* ═══════════════════════════════════════════════
+   UDEMY LIGHT THEME — default (no data-theme needed)
+   ═══════════════════════════════════════════════ */
+:root {
+  /* Backgrounds */
+  --bg:           #f7f9fa;
+  --surface:      #ffffff;
+  --surface2:     #f5f5f5;
+  --surface3:     #ebebeb;
+
+  /* Borders */
+  --border:       #d1d7dc;
+  --border2:      #b4bcc4;
+
+  /* Text */
+  --text:         #1c1d1f;
+  --text2:        #3d3d3d;
+  --muted:        #6a6f73;
+
+  /* Udemy Purple — primary accent */
+  --accent:       #5624d0;
+  --accent-light: #f0ebff;
+  --accent-dark:  #4116a8;
+  --accent-mid:   #7c3aed;
+
+  /* Blue — secondary */
+  --blue:         #2563eb;
+  --blue-light:   #dbeafe;
+
+  /* Semantic */
+  --green:        #1bad4e;
+  --green-light:  #e5f7ec;
+  --yellow:       #f4a021;
+  --yellow-light: #fff3e0;
+  --red:          #dc2626;
+  --red-light:    #fde8e8;
+  --purple:       #7c3aed;
+  --purple-light: #ede9fe;
+  --orange:       #e65c00;
+  --orange-light: #fff0e6;
+
+  /* Shadows */
+  --shadow-sm:  0 1px 4px rgba(0,0,0,.08);
+  --shadow:     0 2px 10px rgba(0,0,0,.1);
+  --shadow-lg:  0 8px 28px rgba(0,0,0,.12);
+  --shadow-xl:  0 20px 60px rgba(0,0,0,.16);
+
+  /* Udemy specifics */
+  --ud-navbar-h:  56px;
+  --ud-radius:    4px;
+}
+
+/* ── Dark mode override ── */
+[data-theme="dark"] {
+  --bg:           #1c1d1f;
+  --surface:      #2d2f31;
+  --surface2:     #3e4143;
+  --surface3:     #52555a;
+  --border:       #3e4143;
+  --border2:      #52555a;
+  --text:         #f7f9fa;
+  --text2:        #d1d7dc;
+  --muted:        #9199a1;
+  --accent:       #a78bfa;
+  --accent-light: #2e1065;
+  --accent-dark:  #c4b5fd;
+  --accent-mid:   #8b5cf6;
+  --blue:         #60a5fa;
+  --blue-light:   #1e3a5f;
+  --green:        #22c55e;
+  --green-light:  #052e16;
+  --yellow:       #fbbf24;
+  --yellow-light: #451a03;
+  --red:          #f87171;
+  --red-light:    #450a0a;
+  --purple:       #a78bfa;
+  --purple-light: #2e1065;
+  --shadow-sm:    0 1px 4px rgba(0,0,0,.3);
+  --shadow:       0 2px 10px rgba(0,0,0,.35);
+  --shadow-lg:    0 8px 28px rgba(0,0,0,.45);
+}
+
+/* ── Smooth theme transition ── */
+*, *::before, *::after {
+  transition: background-color .2s ease, border-color .2s ease, color .1s ease;
+}
+[class*="spinner"], [class*="skeleton"], [class*="shimmer"],
+[class*="animate"], [class*="orb"], [class*="ring"] {
+  transition: none !important;
+}
+
+/* ── Base body ── */
+body {
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar       { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
